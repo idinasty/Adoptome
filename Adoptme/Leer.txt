@@ -1,0 +1,5 @@
+Para poder ejecutar se debe ejecutar el comando 
+
+npm install, tanto en la carpeta backend como en la carpeta de MyApp (Frotend)
+
+ejecutar npm install -g localtunnel 
